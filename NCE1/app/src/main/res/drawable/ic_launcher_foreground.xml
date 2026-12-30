@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- open book -->
+    <path android:fillColor="#ffffff" android:pathData="M54,36c-7,-5 -16,-7 -26,-6v40c10,-1 19,1 26,6c7,-5 16,-7 26,-6V30c-10,-1 -19,1 -26,6z" />
+    <path android:strokeColor="#2f7d5b" android:strokeWidth="2.5" android:fillColor="#00000000"
+        android:pathData="M54,36v40M34,38c6,-0.5 12,0.5 16,3M58,41c4,-2.5 10,-3.5 16,-3" />
+    <!-- "NCE1" text-like bars -->
+    <path android:fillColor="#ffd166" android:pathData="M37,48h4v14h-4zM43,48h3l5,9v-9h4v14h-3l-5,-9v9h-4z" />
+</vector>

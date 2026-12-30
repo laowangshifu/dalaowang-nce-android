@@ -1,0 +1,26 @@
+# Gradle / Android
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# 签名密钥
+*.jks
+*.keystore
+keystore.properties
+
+# 音频（第三方版权资源，不随仓库分发）
+**/assets/audio/
+
+# 构建产物
+*.apk
+*.aab
+
+# 系统文件
+.DS_Store
+*.swp
