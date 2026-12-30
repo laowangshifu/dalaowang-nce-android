@@ -24,12 +24,12 @@
 
 | 目录 | 内容 | 包名 | 版本 |
 | --- | --- | --- | --- |
-| [`新概念英语第一册/`](新概念英语第一册/) | 新概念英语第一册 离线学习 App | `com.laowang.nce1` | v1.8 (versionCode 9) |
-| [`新概念英语第二册/`](新概念英语第二册/) | 新概念英语第二册 离线学习 App | `com.laowang.nce2` | v1.2 (versionCode 3) |
+| [`NCE1/`](NCE1/) | 新概念英语第一册 离线学习 App | `com.laowang.nce1` | v1.8 (versionCode 9) |
+| [`NCE2/`](NCE2/) | 新概念英语第二册 离线学习 App | `com.laowang.nce2` | v1.2 (versionCode 3) |
 
 两个 App 可同时安装（包名不同）。技术栈相同：Android WebView + `WebViewAssetLoader`（虚拟域名 `appassets.androidplatform.net`，全离线，无需联网），原生代码只有一个 `MainActivity.java`。
 
-### 新概念英语第一册
+### NCE1（第一册）
 - 72 课：课文 + 译文（默认隐藏）+ 逐句音频字幕 + 讲义笔记 + 1108 词汇
 - 逐句听写 / 互译 / 单句循环 / 变速播放（0.5×–2×）
 - 剑桥练习、一课一练、错题本
@@ -38,7 +38,7 @@
 - 原生桥含剪贴板复制
 - v1.8 修复：资源编码与单双课起始课号错位（`lesson_id` 对应 `2*lesson_id-3`），此前第 4 单元起课文 / 字幕 / 音频整体错配一课，现已重建并逐课校验
 
-### 新概念英语第二册
+### NCE2（第二册）
 - 96 课：双语课文 + 逐句字幕 + 讲义笔记 + 复述 + 855 词
 - 底部 5 Tab：课文目录、练习中心（单词飞车 / 口语陪练 / 学习复盘）、单词、搜索、我的
 - 无 PDF、无剑桥练习 / 一课一练 / 语法专项（第一册独有）
@@ -46,7 +46,7 @@
 ## 目录结构（两个子项目相同）
 
 ```
-新概念英语第一册/  (或 新概念英语第二册/)
+NCE1/  (或 NCE2/)
 ├── app/
 │   ├── build.gradle
 │   └── src/main/
@@ -58,8 +58,8 @@
 │           ├── data/        # 课程内容 JSON（index.json、lessons/、search.json 等）
 │           ├── img/         # 界面图片
 │           ├── audio/       # 音频（不在仓库内，需自行准备）
-│           ├── figures/     # 第一册练习插图
-│           └── workbook/    # 第一册一课一练题页
+│           ├── figures/     # NCE1 练习插图
+│           └── workbook/    # NCE1 一课一练题页
 ├── tools/                   # 资源整理/构建脚本（Python）
 ├── build.gradle  settings.gradle  gradle.properties  gradlew
 └── gradle/wrapper/
